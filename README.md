@@ -1,2 +1,7 @@
-# l23-dcs-glider
-L-23 Super Blanik glider for DCS World
+# L-23 Super Blanik for DCS World
+
+A free glider mod. Download [L-23.zip](L-23.zip); installing is explained in README.txt inside.
+
+**THIS MATERIAL IS NOT MADE OR SUPPORTED BY EAGLE DYNAMICS SA.**
+
+Made by agentkazak, theagentkazak@gmail.com. Free for personal use with DCS World, not for sale.

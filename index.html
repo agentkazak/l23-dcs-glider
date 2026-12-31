@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L-23 for DCS</title>
+<meta name="claude:search" content="Download page for a free L-23 Super Blanik glider mod for DCS World. Has install steps, controls to bind, starter missions and a flight report form that testers copy or post. White, sky blue and dark red, with a large picture of the glider.">
+<meta name="description" content="A free L-23 Super Blanik glider for DCS World. Download it, fly it, say what feels wrong.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600&display=swap">
+<style>
+:root{--sky:#3567aa;--red:#7d2230;--bg:#fff;--ink:#14202f;--dim:#4a5868;--line:#c9d3de;--field:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101923;--ink:#edf2f7;--dim:#a9b7c6;--line:#34475b;--field:#17232f}}
+:root[data-theme=dark]{--bg:#101923;--ink:#edf2f7;--dim:#a9b7c6;--line:#34475b;--field:#17232f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2{font:600 clamp(34px,5vw,52px)/1.05 "Barlow Semi Condensed",Barlow,Arial,sans-serif;margin:0 0 14px}
+h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:19px;margin:0 0 4px}
+p{margin:0 0 14px;max-width:64ch}a{color:inherit}img{display:block;max-width:100%}
+.in{max-width:1160px;margin:auto;padding:clamp(36px,5vw,68px) max(16px,4vw)}
+header{background:linear-gradient(#3567aa,#a9c3e2);color:#fff}
+header .in{padding-bottom:0}header p{font-size:19px;max-width:52ch}
+header img{width:100%;margin-top:-10px;aspect-ratio:2060/860;object-fit:cover;-webkit-mask:linear-gradient(transparent,#000 14%);mask:linear-gradient(transparent,#000 14%)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border:0;border-radius:4px;background:var(--red);color:#fff;font:600 17px/1.2 Barlow,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn[aria-disabled=true]{opacity:.65;cursor:default}
+:focus-visible{outline:3px solid #e0a020;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:32px clamp(28px,5vw,64px)}
+ol{margin:0;padding-left:1.3em}li{margin-bottom:12px}code{font:15px/1.4 Consolas,monospace;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.red{background:var(--red);color:#fff}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px}.nums b{display:block;font:600 40px/1.1 "Barlow Semi Condensed",Barlow,Arial,sans-serif}
+label{display:block;font-weight:600;margin-bottom:16px}
+input,select,textarea{display:block;width:100%;min-height:46px;margin-top:5px;padding:9px 12px;font:16px/1.4 Barlow,Arial,sans-serif;color:var(--ink);background:var(--field);border:1px solid var(--dim);border-radius:4px}
+textarea{min-height:104px;resize:vertical}.dim{color:var(--dim)}
+footer{border-top:6px solid var(--red)}footer p{font-size:15px;max-width:90ch}
+</style></head><body>
+<header><div class="in">
+<h1>L-23 Super Blanik for DCS World</h1>
+<p>A free two-seat training glider with its own flight model. No engine, no missiles, and nobody to blame for the landing. Fly it and tell me what feels wrong.</p>
+<div class="row"><a class="btn dl" id="dl" href="#install">Download the mod</a><span>Version 0.7.1 public test, December 31, 2026, 33 MB</span></div>
+<p style="margin-top:14px;font-size:17px"><strong>This is a test version.</strong> This exact build has not been test flown yet, so expect a surprise or two.</p>
+</div><img src="img/glider.jpg" alt="White L-23 glider with dark red stripes, seen in flight from the front left"></header>
+<main>
+<section id="install"><div class="in two"><div><h2>Install it</h2><ol>
+<li>Close DCS and unzip <code>L-23.zip</code>.</li>
+<li>Press Windows+R, type <code>shell:SavedGames</code> and press Enter. Open the <code>DCS</code> folder.</li>
+<li>Open <code>Mods</code>, then <code>aircraft</code>. If either folder is missing, create it.</li>
+<li>Copy the whole <code>L-23</code> folder in. You should end up with <code>Saved Games\DCS\Mods\aircraft\L-23\entry.lua</code>.</li>
+<li>Start DCS. The glider appears in the module list and the mission editor.</li></ol></div>
+<div><h2>If something is off</h2>
+<h3>Updating</h3><p>Delete the old <code>L-23</code> folder, then copy in the new one. Your key bindings are stored elsewhere, so they stay.</p>
+<h3>The glider doesn't show up</h3><p>Look for a folder inside a folder, such as <code>L-23\L-23</code>. If you also have a <code>DCS.openbeta</code> folder, the mod may belong in that one.</p>
+<h3>Removing it</h3><p>Delete the <code>L-23</code> folder. The mod doesn't touch your DCS installation.</p>
+<h3>Multiplayer</h3><p>Not tested yet. If you try it, everyone will probably need the mod, and I'd like to hear how it goes.</p></div></div></section>
+<section class="red"><div class="in"><h2>Speeds worth remembering</h2><div class="nums">
+<div><b>37 kt</b>Best glide on the dial</div><div><b>24:1</b>Best glide ratio, wheel down</div><div><b>81 kt</b>Fastest for full stick movement</div><div><b>124 kt</b>Never exceed</div></div></div></section>
+<section><div class="in two"><div><h2>Controls to bind</h2><p>In the DCS controls menu, pick L-23 and look for the category “L-23 glider”. Stick and rudder come first. Rudder matters a lot in a glider.</p>
+<table><thead><tr><th>Control</th><th>How</th></tr></thead><tbody>
+<tr><td>Dive brakes lever</td><td>An axis. Your throttle works well. Key: B</td></tr>
+<tr><td>Wheel brake</td><td>Key W, or the “Wheel brake lever” axis</td></tr>
+<tr><td>Trim nose up, nose down, centre</td><td>Buttons. One press is 2 to 3 knots</td></tr>
+<tr><td>Altimeter knob</td><td>Buttons, or drag it with the mouse</td></tr>
+<tr><td>Audio variometer</td><td>Button, or click the panel switch. Starts off</td></tr>
+<tr><td>Air vent, side window</td><td>Button, or click them</td></tr>
+<tr><td>Numbers on screen</td><td>Right Ctrl + Right Shift + I</td></tr></tbody></table></div>
+<div><img src="img/cockpit.jpg" alt="Front cockpit with round dials, blue dive brake handle and a red yaw string on the canopy"><p class="dim" style="margin-top:12px">Keep the red yarn on the canopy straight and you're flying well. This picture is from Blender, not DCS.</p></div></div></section>
+<section><div class="in two" style="padding-top:0"><div><h2>Where to start</h2><p>These quick missions come with it. They are all around Mozdok on the Caucasus map.</p></div>
+<div><h3>Free flight, 5,000 ft</h3><p>Calm air, high above Mozdok airfield. Try speeds, turns, stalls and airbrakes.</p><h3>Over the field, 2,000 ft</h3><p>Calm air, 2,000 ft above Mozdok airfield. Look around, then join the pattern and land.</p><h3>Landing pattern, 1,000 ft</h3><p>Calm air, on left downwind at Mozdok with the runway on your left. Fly base and final, and land.</p><h3>Landing practice</h3><p>Calm air, on final approach to Mozdok. Use the airbrakes to come down.</p></div></div></section>
+<section id="report" style="border-top:1px solid var(--line)"><div class="in"><h2>How did it fly?</h2>
+<p>Fill in what you can. Copy the report and send it to me, or post it on GitHub if you have an account. GitHub posts are public.</p>
+<form id="f" class="two"><div>
+<label for="exp">Have you flown a real glider?<select id="exp"><option>No</option><option>Once or twice</option><option>Yes, I'm a glider pilot</option><option>Yes, in an L-23</option></select></label>
+<label for="gear">Your stick and pedals<input id="gear" placeholder="Twist stick, no pedals"></label>
+<label for="mis">What did you fly?<select id="mis"><option>Free flight, 5,000 ft</option><option>Over the field, 2,000 ft</option><option>Landing pattern, 1,000 ft</option><option>Landing practice</option><option>My own mission</option></select></label>
+<label for="score">Overall<select id="score"><option>Feels right</option><option selected>Good, with some rough spots</option><option>Something is clearly wrong</option><option>It didn't load or crashed</option></select></label></div><div>
+<label for="good">What felt right?<textarea id="good"></textarea></label>
+<label for="bad">What felt wrong? Speed and what you were doing help most<textarea id="bad"></textarea></label>
+<div class="row"><button class="btn" id="copy" type="button">Copy my report</button><a class="btn alt" id="post" href="#report">Post it on GitHub</a></div><p id="msg" role="status" style="margin-top:12px"></p></div></form>
+<p class="dim">For landings, stalls and spins, also send <code>Saved Games\DCS\Logs\L23_flight.csv</code>. The mod writes your last flight there: speeds, attitude, controls and position on the map. It stays on your computer unless you send it.</p></div></section>
+</main>
+<footer><div class="in"><h3>New in 0.7.1 public test</h3><ul><li>Newest flight model, 3D model and textures.</li><li>Four missions: free flight, over the field, landing pattern and landing practice.</li></ul>
+<p><strong>THIS MATERIAL IS NOT MADE OR SUPPORTED BY EAGLE DYNAMICS SA.</strong></p>
+<p>Made by agentkazak, theagentkazak@gmail.com. Free for personal use with DCS World, not for sale. Not connected with the maker of the real aircraft. For fun only, not for flight training.</p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),ver='0.7.1 public test',owner=(location.hostname.match(/^([\w-]+)\.github\.io$/)||[])[1],name=location.pathname.split('/')[1],repo=owner&&name?`https://github.com/${owner}/${name}`:'';
+const text=()=>[`L-23 version: ${ver}`,`Real gliders: ${$('exp').value}`,`Stick and pedals: ${$('gear').value||'-'}`,`Flew: ${$('mis').value}`,`Overall: ${$('score').value}`,'',`Felt right: ${$('good').value||'-'}`,'',`Felt wrong: ${$('bad').value||'-'}`].join('\n');
+const link=()=>{if(repo)$('post').href=`${repo}/issues/new?title=${encodeURIComponent('Flight report, L-23 '+ver)}&body=${encodeURIComponent(text())}`};
+if(repo)$('dl').href='L-23.zip';else for(const i of['dl','post']){$(i).setAttribute('aria-disabled','true');$(i).title='Works once the page is on GitHub';$(i).onclick=e=>e.preventDefault()}
+$('f').addEventListener('input',link);$('f').addEventListener('submit',e=>e.preventDefault());link();
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('msg').textContent='Copied. Paste it into a message to me.'}catch{$('msg').textContent='Your browser blocked copying. Here it is to select: '+text()}};
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),I=['exp','gear','mis','score','good','bad'];h?.snapshot(()=>I.map(i=>$(i).value));h?.ready?.(d=>Array.isArray(d)&&d.forEach((v,k)=>{$(I[k]).value=v}))</script>
+</body></html>
