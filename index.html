@@ -34,7 +34,7 @@ footer{border-top:6px solid var(--red)}footer p{font-size:15px;max-width:90ch}
 <header><div class="in">
 <h1>L-23 Super Blanik for DCS World</h1>
 <p>A free two-seat training glider with its own flight model. No engine, no missiles, and nobody to blame for the landing. Fly it and tell me what feels wrong.</p>
-<div class="row"><a class="btn dl" id="dl" href="#install">Download the mod</a><span>Version 0.7.1 public test, December 31, 2026, 33 MB</span></div>
+<div class="row"><a class="btn dl" id="dl" href="#install">Download the mod</a><span>Version 0.7.3 public test, January 1, 2027, 33 MB</span></div>
 <p style="margin-top:14px;font-size:17px"><strong>This is a test version.</strong> This exact build has not been test flown yet, so expect a surprise or two.</p>
 </div><img src="img/glider.jpg" alt="White L-23 glider with dark red stripes, seen in flight from the front left"></header>
 <main>
@@ -75,11 +75,11 @@ footer{border-top:6px solid var(--red)}footer p{font-size:15px;max-width:90ch}
 <div class="row"><button class="btn" id="copy" type="button">Copy my report</button><a class="btn alt" id="post" href="#report">Post it on GitHub</a></div><p id="msg" role="status" style="margin-top:12px"></p></div></form>
 <p class="dim">For landings, stalls and spins, also send <code>Saved Games\DCS\Logs\L23_flight.csv</code>. The mod writes your last flight there: speeds, attitude, controls and position on the map. It stays on your computer unless you send it.</p></div></section>
 </main>
-<footer><div class="in"><h3>New in 0.7.1 public test</h3><ul><li>Newest flight model, 3D model and textures.</li><li>Four missions: free flight, over the field, landing pattern and landing practice.</li></ul>
+<footer><div class="in"><h3>New in 0.7.3 public test</h3><ul><li>Fixes a few textures that were missing from the first download.</li><li>Newest flight model, 3D model and textures.</li><li>Four missions: free flight, over the field, landing pattern and landing practice.</li></ul>
 <p><strong>THIS MATERIAL IS NOT MADE OR SUPPORTED BY EAGLE DYNAMICS SA.</strong></p>
 <p>Made by agentkazak, theagentkazak@gmail.com. Free for personal use with DCS World, not for sale. Not connected with the maker of the real aircraft. For fun only, not for flight training.</p></div></footer>
 <script>{
-const $=i=>document.getElementById(i),ver='0.7.1 public test',owner=(location.hostname.match(/^([\w-]+)\.github\.io$/)||[])[1],name=location.pathname.split('/')[1],repo=owner&&name?`https://github.com/${owner}/${name}`:'';
+const $=i=>document.getElementById(i),ver='0.7.3 public test',owner=(location.hostname.match(/^([\w-]+)\.github\.io$/)||[])[1],name=location.pathname.split('/')[1],repo=owner&&name?`https://github.com/${owner}/${name}`:'';
 const text=()=>[`L-23 version: ${ver}`,`Real gliders: ${$('exp').value}`,`Stick and pedals: ${$('gear').value||'-'}`,`Flew: ${$('mis').value}`,`Overall: ${$('score').value}`,'',`Felt right: ${$('good').value||'-'}`,'',`Felt wrong: ${$('bad').value||'-'}`].join('\n');
 const link=()=>{if(repo)$('post').href=`${repo}/issues/new?title=${encodeURIComponent('Flight report, L-23 '+ver)}&body=${encodeURIComponent(text())}`};
 if(repo)$('dl').href='L-23.zip';else for(const i of['dl','post']){$(i).setAttribute('aria-disabled','true');$(i).title='Works once the page is on GitHub';$(i).onclick=e=>e.preventDefault()}
